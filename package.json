@@ -1,0 +1,40 @@
+{
+  "name": "shmaker-dev",
+  "version": "1.0.0",
+  "description": "Development CLI tool for shmaker",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "bin": {
+    "shmaker-dev": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "start": "node dist/cli.js",
+    "test": "echo \"No tests yet\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shailesh-04/shmaker-dev.git"
+  },
+  "keywords": [
+    "shmaker",
+    "cli",
+    "dev-tool",
+    "typescript"
+  ],
+  "author": "Shailesh Makavana",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/shailesh-04/shmaker-dev/issues"
+  },
+  "homepage": "https://github.com/shailesh-04/shmaker-dev#readme",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "commander": "^14.0.0"
+  }
+}
