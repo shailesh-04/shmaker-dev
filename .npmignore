@@ -1,0 +1,9 @@
+src/
+test/
+tsconfig.json
+nodemon.json
+*.test.ts
+*.spec.ts
+.eslintrc
+.prettierrc
+.git/
